@@ -1,0 +1,16 @@
+node_modules/
+dist/
+data/
+.env
+*.log
+data-dev/
+backups/
+.env.*
+!.env.example
+*.db
+*.db-wal
+*.db-shm
+.DS_Store
+.scan-allow
+readwise-chunks.json
+readwise-chunks.state.json
